@@ -19,11 +19,13 @@ They allocate responsibility between clients, tools and the service; detailed
 records established structured portability behavior. It complements, rather
 than replaces, UDDF and CSV exports, retained original files, complete archives,
 and operator backup/restore.
-records the structured open format used for logbook portability. It complements,
-rather than replaces, UDDF and CSV exports, retained original files, complete
+
+[Define shared boundaries before selecting client technology](adr/engineering-practices/define-shared-boundaries-before-selecting-client-technology.md)
 is proposed. It asks future cross-client work to begin with demonstrated shared
 journeys and boundaries rather than a technology choice; framework, Android
 implementation, migration and common offline-model choices remain open.
+The proposed [cross-client code-reuse evaluation](adr/engineering-practices/evaluate-cross-client-code-reuse.md)
+defines the evidence needed to assess candidate approaches without selecting one.
 Existing `DECISIONS.md` documents are the current source for detailed
 component-local decisions. A future, separately planned migration should move
 them into repository-local ADR collections; this product-level ADR collection

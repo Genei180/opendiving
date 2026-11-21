@@ -40,11 +40,12 @@ The application service owns validation, import behavior, durable storage and
 subsequent access to the resulting logbook data.
 
 This decision does not require all future device integrations to use the same
-library or client architecture. A transport-neutral device-access adapter may
-be proposed later if it advances usability and interoperability. Such an adapter
-would define an acquisition contract for USB, Bluetooth or other transports;
-it would not decide a single hardware library, make every client support every
-device, or move device transport logic into the application service.
+library or client architecture. The proposed
+[cross-client code-reuse evaluation](../engineering-practices/evaluate-cross-client-code-reuse.md)
+may test a transport-neutral acquisition contract for USB, Bluetooth or other
+transports. It does not establish that contract, decide a single hardware
+library, make every client support every device, or move device transport logic
+into the application service.
 
 ## Consequences
 
@@ -60,12 +61,6 @@ device, or move device transport logic into the application service.
 - Device support may differ between clients.
 - Shared device behavior requires deliberate coordination rather than appearing
   automatically through the application service.
-
-### Follow-up
-
-- If more than one client or tool needs direct device support, define a separate
-  proposed ADR for the device-access adapter contract, its ownership and its
-  supported transports.
 
 ## Links
 

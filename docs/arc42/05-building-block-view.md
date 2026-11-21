@@ -60,6 +60,13 @@ The current repository mapping, including the existing web and iOS clients, is
 recorded in [07 — Deployment view](07-deployment-view.md).
 Deployment concerns are described in [07 — Deployment view](07-deployment-view.md).
 
+The proposed shared-client platform below is intentionally separate from the
+current realization. It shows the intended deduplication boundary: common UI,
+domain and application-contract code may be shared, while hardware transports,
+permissions and device libraries remain native adapters. The proposal compares
+candidate approaches in
+[Evaluate cross-client code reuse](adr/engineering-practices/evaluate-cross-client-code-reuse.md).
+
 ```mermaid
 flowchart TB
     subgraph People[People]
@@ -73,19 +80,20 @@ flowchart TB
     end
 
     subgraph Application[OpenDiving application]
-        Client[OpenDiving client<br/>current web and iOS implementations;<br/>target approach unselected]
+        Client[OpenDiving clients<br/>web/PWA and iOS/Android]
 
         subgraph Instance[Independently operated OpenDiving instance]
             Service[OpenDiving service<br/>opendiving-api]
             Data[(Durable instance data<br/>PostgreSQL and uploaded files)]
-            Service -->|manages| Data
+            Service -->|persists and retrieves| Data
         end
 
-        Client <-->|REST application contract| Service
+        Client <-->|authenticated REST application contract| Service
     end
 
-    Diver -->|controls| Client
-    File -->|imports original bytes| Client
+    Diver -->|uses| Client
+    File -->|selects for import| Client
+    Client -->|uploads original bytes and import request| Service
 
     classDef boundary fill:#e8f1fb,stroke:#2563a8,stroke-width:2px,color:#102a43
     class Client,Service,Data boundary
@@ -96,6 +104,14 @@ flowchart TB
 | **OpenDiving clients** | [`opendiving-web`](https://github.com/opendiving/opendiving-web), [`opendiving-ios`](https://github.com/opendiving/opendiving-ios); Android not yet implemented | Provide the diver's platform-appropriate experience. The target implementation approach remains unselected under [Define shared boundaries before selecting client technology](adr/engineering-practices/define-shared-boundaries-before-selecting-client-technology.md). | User interaction; REST application contract; original-file intake; shared acquisition contract with platform-specific adapters. |
 | **OpenDiving service** | [`opendiving-api`](https://github.com/opendiving/opendiving-api) | Enforces logbook behavior independent of a particular client and protects portability, authentication, authorization and compatibility. | REST application contract; authentication; authorization; file import/export; validation. |
 | **Durable instance data** | Operated with `opendiving-api` | Retains durable logbook records and original uploaded files. | API-managed data storage. |
+
+### Proposed reuse boundary
+
+The proposed evaluation may test reuse above the established application and
+original-file boundaries. It does not establish a shared platform, user
+interface, local store, synchronisation protocol or device-acquisition contract.
+Candidate approaches must demonstrate a named journey and preserve
+platform-specific adapters where needed.
 
 ### Level 1 interfaces
 

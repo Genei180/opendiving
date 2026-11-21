@@ -49,10 +49,9 @@ every release, or require a shared framework.
   original-file retention.
 - **Offline:** clients may keep local working copies, but the service remains
   authoritative. There is no common synchronisation protocol yet.
-- **Device access:** dive-computer acquisition should be a shared capability
-  across web/PWA, Android and iOS. The acquisition contract should be shared,
-  while Bluetooth, USB, permissions and device-library adapters may remain
-  platform-specific.
+- **Device access:** dive-computer acquisition is client- or tool-specific
+  today. Any future shared capability or acquisition contract must preserve
+  platform-specific Bluetooth, USB, permissions and device-library adapters.
 
 Before making that technology decision, the proposal must:
 
@@ -91,6 +90,9 @@ protocol. Those are separate decisions.
   or a new service contract.
 - If a common offline/synchronisation contract is needed, make that decision
   under [Keep the server authoritative while clients may work offline](../interoperability-and-data/keep-server-authoritative-while-clients-may-work-offline.md).
+- The proposed [cross-client code-reuse evaluation](evaluate-cross-client-code-reuse.md)
+  tests candidate approaches against these boundaries and the retained
+  SwiftUI/web baseline.
 
 ## Links
 
