@@ -98,6 +98,11 @@ should, where applicable:
   native adapter, including cancellation and a recoverable failure; and
 - preserve the original-file lifecycle.
 
+These exploratory prototypes gather evidence only. Before progressing beyond
+them, derive the formal comparison criteria and their priorities from the
+quality goals collaboratively agreed for the product. Do not treat a framework,
+prototype or one successful slice as a selection outcome before that agreement.
+
 Compare the evidence with continued client-specific evolution. Choose a future
 direction only in a follow-up ADR that records the evidence, migration and
 rollback approach. Retain independently evolved clients if no candidate reduces
