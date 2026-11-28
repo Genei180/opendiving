@@ -12,10 +12,10 @@ discussion need one discoverable product-level home.
 
 ## Decision drivers
 
-- A self-hoster needs a single place to start.
-- Cross-component decisions must be visible without assigning them to an
-  implementation component that does not own them.
-- Component repositories should remain focused on their own implementation.
+- The current product repository gives a self-hoster a single place to start.
+- Existing cross-component material has a discoverable home without assigning
+  it to an implementation component that does not own it.
+- Component repositories currently retain their own implementation material.
 
 ## Decision outcome
 
@@ -33,14 +33,15 @@ local decision registers.
 
 ### Negative / trade-offs
 
-- Product documentation must link to, rather than reproduce, component detail.
+- Product documentation links to, rather than reproduces, component detail.
 - Detailed component `DECISIONS.md` records can remain difficult to discover
   when a contributor starts from a product-level question.
 
 ### Follow-up
 
-- Maintain the ADRs and add short product ADRs only for decisions that
-  genuinely affect shared product boundaries.
+- If contributors and maintainers agree to use the proposed ADR process, add
+  short product ADRs only for decisions that genuinely affect shared product
+  boundaries.
 
 ## Links
 

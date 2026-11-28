@@ -1,16 +1,17 @@
 # Architecture decision records
 
-These are **MADR-style** records: short Markdown files that make a decision
-reviewable in a pull request. They cover product-level decisions. Existing
-component decision registers remain the current local record until each
-component establishes its own ADR collection.
+This is a **proposed MADR-style** product decision-record process: short
+Markdown files intended to make a cross-cutting decision reviewable in a pull
+request. Contributors and maintainers must agree to use this process before it
+is treated as a governance rule. Existing component decision registers remain
+the current local record.
 
 ## Placement rule
 
 | Put the decision in | When it affects |
 | --- | --- |
 | This `docs/arc42/adr/` collection | Product boundaries, several repositories, instance operators, public compatibility or a product-level quality goal. |
-| A component repository's local decision records | Implementation details, local architecture or a decision whose consequences stay within that component. Today these are `DECISIONS.md`; each component should move to repository-local ADRs in a separately planned migration. |
+| A component repository's local decision records | Implementation details, local architecture or a decision whose consequences stay within that component. Today these are `DECISIONS.md`; an owning repository may separately propose and agree to adopt local ADRs and a migration strategy. |
 
 ## Groups
 
@@ -22,10 +23,15 @@ component establishes its own ADR collection.
   release coordination and contribution-facing practices.
 - [`template.md`](template.md) — copy this for a new shared decision.
 
-## ADR workflow
+## Proposed ADR workflow
 
-1. **Decide where it belongs.** Use this collection for a product-wide
-   decision; keep a component-local decision in the repository that owns it.
+This workflow is a discussion proposal for shared work. It does not change an
+existing component's contribution rules or make an ADR implementation
+commitment until contributors and maintainers agree to apply it.
+
+1. **Decide where it belongs.** For shared work, consider this collection for a
+   product-wide decision; keep a component-local decision in the repository
+   that owns it.
 2. **Discuss, then propose.** Start a GitHub Discussion when the question or
    options are still open. When there is a concrete direction, add a short ADR
    with status `proposed`. Link relevant discussion, issues or evidence when
@@ -40,9 +46,9 @@ component establishes its own ADR collection.
 ## Current component decision registers
 
 The following `DECISIONS.md` files are the current local records. They are not
-duplicated or migrated by this product ADR collection. In the future, each
-component repository should establish and maintain its own local ADR collection
-and migrate its decisions with repository-specific review and history strategy.
+duplicated or migrated by this product ADR collection. Each owning repository
+may separately propose and agree to establish a local ADR collection and a
+repository-specific migration and history strategy.
 
 | Repository | Main local concerns |
 | --- | --- |

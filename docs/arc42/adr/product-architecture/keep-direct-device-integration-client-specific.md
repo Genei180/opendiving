@@ -11,18 +11,19 @@ support it, directly from a dive computer. The current iOS client communicates
 with supported devices over Bluetooth and submits the resulting data through the
 application interface. The web client does not provide that hardware interface.
 
-The product needs a clear allocation of responsibility while it supports devices
-with different transports, permissions, operating-system APIs and testing needs.
+The current client landscape has different transports, permissions,
+operating-system APIs and testing approaches, so the existing allocation of
+device-access responsibility is documented here.
 
 ## Decision drivers
 
 - Device access depends on platform capabilities and user-granted permissions.
-- A diver's logbook and imported original data must remain portable across
-  clients and instances.
-- The application service must not depend on a particular device transport or
-  client runtime.
-- New device support should not require every client to adopt unrelated hardware
-  libraries.
+- Current imported original-data handling supports portability across clients
+  and instances.
+- The current application service does not depend on a particular device
+  transport or client runtime.
+- Existing device support does not make every client adopt the same hardware
+  library.
 
 ## Considered options
 

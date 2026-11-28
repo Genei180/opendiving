@@ -13,18 +13,18 @@ impact is invisible.
 
 ## Decision drivers
 
-- Contributors need a focused way to discuss a shared change.
-- API compatibility must be considered before client work is merged.
-- Product releases must represent compatible deployable components.
+- Contributors currently use repository discussion and review to coordinate a
+  shared change.
+- Existing API review considers compatibility before client work is merged.
+- Current product releases represent compatible deployable components.
 
 ## Decision outcome
 
-Start changes that require an API contract change in the API repository and
-link the affected client work. Treat public contract, configuration and
-operator-facing changes as cross-component concerns. Keep the existing
-product-level release coordination as the place that publishes a matched API
-and web product release; record new shared compatibility rules here when they
-are adopted.
+Current practice starts API contract changes in the API repository and links
+affected client work. Public contract, configuration and operator-facing changes
+are currently reviewed as cross-component concerns. Existing product-level
+release coordination publishes a matched API and web product release. Any new
+shared compatibility rule would need separate proposal and agreement.
 
 ## Consequences
 
@@ -43,8 +43,9 @@ are adopted.
 
 ### Follow-up
 
-- Make compatibility expectations explicit for every feature that spans more
-  than one client, including iOS rollout and release timing where relevant.
+- Consider whether a separately proposed compatibility expectation is needed
+  for a feature that spans more than one client, including iOS rollout and
+  release timing where relevant.
 
 ## Links
 

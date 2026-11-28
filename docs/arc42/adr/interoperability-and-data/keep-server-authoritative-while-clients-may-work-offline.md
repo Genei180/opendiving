@@ -13,17 +13,18 @@ competing storage models.
 
 ## Decision drivers
 
-- Offline work must not require a permanently connected client.
-- Authorization, ownership and durable accepted state need one authority.
-- Future clients need a common boundary without assuming identical UI or local
-  storage technology.
+- Existing offline-capable work does not require a permanently connected client.
+- Current authorization, ownership and durable accepted state are handled by the
+  service.
+- Future clients can use the existing application boundary without assuming
+  identical UI or local storage technology.
 
 ## Decision outcome
 
 Clients may keep a local working copy, cache data and queue intended changes.
 The API remains authoritative for validation, authorization and accepted
-persisted state. A future shared synchronisation proposal must define retry,
-idempotency, ordering and conflict semantics explicitly before it is adopted.
+persisted state. Any future shared synchronisation proposal would need to state
+retry, idempotency, ordering and conflict semantics before it could be adopted.
 
 ## Consequences
 
@@ -34,7 +35,8 @@ idempotency, ordering and conflict semantics explicitly before it is adopted.
 
 ### Negative / trade-offs
 
-- A client must handle rejection and reconciliation after reconnecting.
+- A client handles rejection and reconciliation after reconnecting according to
+  its own implementation.
 - This ADR does not itself define a common synchronisation protocol.
 
 ### Follow-up

@@ -7,7 +7,7 @@
 ## Context and problem statement
 
 Authenticating a caller does not establish that it may read, modify, delete, or
-administer a particular resource. OpenDiving must protect each independently
+administer a particular resource. The current service protects each independently
 operated instance's records and access rules even when a client is modified,
 misconfigured, offline, or acting on behalf of a user through an API key.
 
@@ -17,10 +17,10 @@ controls improve the experience, but they cannot be the enforcement point.
 
 ## Decision drivers
 
-- Divers and operators require instance-controlled protection of their data.
-- Client-side checks are bypassable and cannot protect direct API access.
-- User-owned tools need bounded access without automatically receiving an
-  account's privileged capabilities.
+- Current instance-controlled protection covers divers' and operators' data.
+- Client-side checks are bypassable and do not protect direct API access.
+- Current user-owned tools have bounded access rather than automatically
+  receiving an account's privileged capabilities.
 
 ## Decision outcome
 
@@ -43,10 +43,10 @@ checks.
 
 ### Negative / trade-offs
 
-- API implementation must apply authorization before cached or durable resource
-  access and keep rules aligned with the public contract.
-- Clients must handle refused operations and may need to refresh their local
-  view after authorization or ownership changes.
+- The API applies authorization before cached or durable resource access and
+  keeps rules aligned with the public contract.
+- Clients handle refused operations and may refresh their local view after
+  authorization or ownership changes.
 
 ## Links
 

@@ -38,7 +38,12 @@ point for discussion, not a claim that trade-offs never occur.
    safely handled when connectivity, devices or services fail.
 4. **Interoperability** — clients, dive computers and file formats can exchange
    useful data through explicit, compatible boundaries.
-5. **Maintainability** — contributors can understand boundaries, evaluate
+5. **Platform portability** — people can access the logbook through appropriate
+   supported client platforms without platform choice trapping their data or
+   prescribing one cross-platform technology. This is distinct from data
+   portability, which concerns export, import, retained original files and
+   independently operated instances.
+6. **Maintainability** — contributors can understand boundaries, evaluate
    trade-offs and evolve the product without avoidable duplication or surprise
    breakage.
 

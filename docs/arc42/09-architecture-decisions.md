@@ -14,20 +14,23 @@ The current API boundary has established product-level responsibility records fo
 [authentication](adr/product-architecture/authenticate-api-principals-at-service-boundary.md)
 and
 [authorization](adr/product-architecture/authorize-operations-and-resource-access-at-service-boundary.md).
-They allocate responsibility between clients, tools and the service; detailed
+They allocate responsibility between clients, tools and the service. Detailed
+authentication and authorization mechanisms remain in the API documentation and
+local decision records.
+
 [Use DiveJSON for structured logbook portability](adr/interoperability-and-data/use-divejson-for-structured-logbook-portability.md)
 records established structured portability behavior. It complements, rather
 than replaces, UDDF and CSV exports, retained original files, complete archives,
 and operator backup/restore.
-records the structured open format used for logbook portability. It complements,
-rather than replaces, UDDF and CSV exports, retained original files, complete
+
+[Define shared boundaries before selecting client technology](adr/engineering-practices/define-shared-boundaries-before-selecting-client-technology.md)
 is proposed. It asks future cross-client work to begin with demonstrated shared
 journeys and boundaries rather than a technology choice; framework, Android
 implementation, migration and common offline-model choices remain open.
 Existing `DECISIONS.md` documents are the current source for detailed
-component-local decisions. A future, separately planned migration should move
-them into repository-local ADR collections; this product-level ADR collection
-does not rewrite that history.
+component-local decisions. An owning repository may separately propose and agree
+to adopt a local ADR collection and a migration strategy; this product-level ADR
+collection does not require or rewrite that history.
 
 ### When a decision belongs here
 
@@ -39,5 +42,6 @@ Create or update a product ADR when it changes at least one of these:
 - a shared engineering rule needed to make cross-repository work reviewable.
 
 Otherwise record it in the affected repository, following its contribution and
-decision-record guidance. As component repositories establish local ADR
-collections, use those ADRs for new local decisions.
+decision-record guidance. If a component repository later adopts a local ADR
+collection by its own agreement, that repository can use it for new local
+decisions.

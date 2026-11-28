@@ -15,8 +15,8 @@ already serves a more specific audience:
   decision register: [API decisions](https://github.com/opendiving/opendiving-api/blob/main/DECISIONS.md),
   [web decisions](https://github.com/opendiving/opendiving-web/blob/main/DECISIONS.md),
   and [iOS decisions](https://github.com/opendiving/opendiving-ios/blob/main/DECISIONS.md).
-  The intended future direction is repository-local ADR collections; migrating
-  those existing records is separate work for each owning repository.
+   An owning repository may separately propose and agree to adopt a local ADR
+   collection and a migration strategy for those existing records.
 
 ## How to use this documentation
 
@@ -27,13 +27,12 @@ already serves a more specific audience:
    component or boundary involved.
 3. Read [09 — Architecture decisions](09-architecture-decisions.md) and the
    [ADR index](adr/README.md) before proposing a cross-component change.
-4. Follow the [ADR workflow](adr/README.md#adr-workflow): discuss an open
-   cross-cutting question if needed, propose the decision, accept it, then
-   implement it. Record a decision in the repository that owns it. A decision
-   affecting the product contract, several components, or deployment belongs
-   here; a component-local decision belongs in that repository's local ADR
-   collection when it has one, otherwise in its current decision-record
-   guidance.
+4. Review the proposed [ADR workflow](adr/README.md#proposed-adr-workflow)
+   when discussing a cross-cutting question. It is a collaboration proposal,
+   not an adopted governance rule: contributors and maintainers must agree on
+   its use and on any decision it records. A component-local decision remains in
+   its owning repository's current decision-record guidance unless that
+   repository separately adopts a local ADR collection.
 
 ## Status vocabulary
 
