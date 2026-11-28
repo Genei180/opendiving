@@ -104,6 +104,36 @@ rollback approach. Retain independently evolved clients if no candidate reduces
 long-term complexity without losing current offline or device-acquisition
 capabilities.
 
+### Tauri prototype
+
+The companion `opendiving-web` branch
+`adr/evaluate-cross-client-code-reuse` contains the first
+desktop-development Tauri prototype. It opens the existing Next.js interface in
+a development WebView and adds a typed native acquisition command. The initial
+adapter accepts a selected original export file, returns its bytes and metadata
+through the command boundary, and sends the result through the existing import
+flow.
+
+This is work in progress and evidence for this proposed ADR, not a completed
+client-platform implementation or framework selection. It currently supplies a
+desktop development prototype only; it does not provide Android or iOS clients.
+Making either mobile target usable is a later step after the desktop slice has
+been evaluated, including platform initialization, device-reachable development
+servers, platform-specific integration and the required mobile frontend/API
+topology.
+
+This prototype is evidence under test that the existing interface can meet a
+candidate acquisition boundary at a Tauri command. It does **not** establish a
+transport-neutral acquisition contract or demonstrate Bluetooth or USB
+acquisition: the iOS adapter depends on Swift, CoreBluetooth and `libdc-swift`,
+so its implementation cannot be copied into Tauri's Rust process. A future Rust
+adapter would need to preserve the same original-artifact and outcome behavior
+if that contract is adopted. The current Next.js application also uses server
+features, so a packaged Tauri client still needs a static/mobile frontend build
+and direct API topology before it can replace the deployed web server; Android
+or iOS development additionally needs Tauri platform initialization and a
+device-reachable development server.
+
 ## Consequences
 
 - The project can assess code reuse from evidence rather than a framework
