@@ -20,18 +20,18 @@ original dive-computer files and stored images.
 
 ## Decision drivers
 
-- Divers need a structured, documented and non-proprietary logbook export.
-- Clients and tools need one primary structured interchange boundary.
-- Portability must preserve original dive-computer files where those bytes carry
-  information beyond converted logbook data.
-- A full account transfer must not be confused with an operator backup of the
-  instance database and file store.
+- The existing export supports a structured, documented and non-proprietary
+  logbook format.
+- Clients and tools currently have one primary structured interchange format.
+- Existing archive export retains original dive-computer files where applicable.
+- Current documentation distinguishes account transfer from an operator backup
+  of the instance database and file store.
 
 ## Decision outcome
 
-Use DiveJSON as OpenDiving's canonical structured format for logbook export and
-import. OpenDiving produces a standalone `.divejson` document and includes the
-same document as `logbook.divejson` in its complete ZIP archive.
+The API currently uses DiveJSON as OpenDiving's primary structured format for
+logbook export and import. It produces a standalone `.divejson` document and
+includes the same document as `logbook.divejson` in its complete ZIP archive.
 
 UDDF and CSV remain supported complementary exports; neither is replaced by
 this decision. The complete archive is an account-level portability and
@@ -52,8 +52,9 @@ documented database-and-files operator backup procedure.
 
 - Features with no DiveJSON representation, such as unfinished drafts or
   account images, require the complete archive when they must travel.
-- Export compatibility must track the DiveJSON version supported by the API.
-- Operators still need database-and-files backups for complete instance
+- Export compatibility changes are tied to the DiveJSON version supported by
+  the API.
+- Database-and-files backups remain the documented route for complete instance
   recovery.
 
 ## Links

@@ -12,13 +12,16 @@ an instance they control.
 
 ## Decision drivers
 
-- Divers need a practical exit path and recoverable data.
-- Self-hosted instances must remain viable without a central project service.
+- Existing product documentation presents a practical exit path and recoverable
+  data as product value.
+- Existing self-hosted instances operate without a central project service.
 
 ## Decision outcome
 
-Treat retained original files, documented backup/restore, open-format export
-and independently operable instances as product quality goals.
+Current product behavior retains original files where applicable, documents
+backup/restore, provides open-format export and supports independently operable
+instances. The proposed quality-goal priorities in the arc42 baseline remain
+subject to collaborative agreement.
 
 The structured logbook format used for portability is decided separately in
 [Use DiveJSON for structured logbook portability](use-divejson-for-structured-logbook-portability.md).
@@ -27,7 +30,8 @@ The structured logbook format used for portability is decided separately in
 
 ### Positive
 
-- New features are assessed against clear data-ownership guarantees.
+- These existing portability mechanisms provide evidence for discussing
+  data-ownership goals.
 
 ### Negative / trade-offs
 

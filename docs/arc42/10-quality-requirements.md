@@ -19,14 +19,22 @@ OpenDiving
 ├── Interoperability
 │   ├── dive-computer and client integration
 │   ├── selective sharing of dives and trips
-│   ├── useful links between people and their records
+│   └── useful links between people and their records
+├── Platform portability
+│   ├── appropriate supported client platforms
+│   ├── no required cross-platform runtime or user interface
+│   └── platform choice does not trap a diver's data
 └── Maintainability
     ├── explicit component boundaries
-    ├── discoverable decisions
-    └── small, reviewable cross-repository changes
+    ├── small, reviewable cross-repository changes
+    └── deliberate reuse or justified duplication across clients
 ```
 
 ## Quality scenarios
+
+The following priorities are provisional discussion inputs. Maintainers and
+contributors must agree their ordering and trade-offs before using them as
+formal acceptance criteria for architectural or technology decisions.
 
 | Priority | Scenario | Expected response |
 | --- | --- | --- |
@@ -34,3 +42,4 @@ OpenDiving
 | High | An instance operator needs to leave or restore an installation. | Database and uploaded files can be exported, backed up and restored using documented procedures. |
 | High | A connection, client device or service fails during a change. | The system avoids silent data loss and provides a recoverable path to a correct result. |
 | High | An API or file-format change affects an integration. | The boundary is explicit, compatibility is assessed, and affected clients or tools can evolve safely. |
+| Provisional | A maintainer implements or changes comparable behavior in more than one client. | The cross-client development and testing effort is visible; duplication is either avoided through justified reuse or retained deliberately when platform-specific work better serves the agreed quality goals. |

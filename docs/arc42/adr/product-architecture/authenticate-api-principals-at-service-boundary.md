@@ -18,10 +18,10 @@ API repository's authentication documentation.
 
 ## Decision drivers
 
-- Access decisions need a trustworthy, instance-controlled principal.
-- Multiple clients and tools need one documented application boundary.
-- Credential mechanisms must be able to evolve without making a particular
-  client runtime or identity provider a product architecture requirement.
+- Current access decisions use a trustworthy, instance-controlled principal.
+- Multiple clients and tools use one documented application boundary.
+- Current credential mechanisms can evolve without making a particular client
+  runtime or identity provider a product architecture requirement.
 - Self-hosted instances retain control over configuration and optional identity
   capabilities.
 
@@ -49,8 +49,8 @@ and API-key details remain implementation and operational concerns owned by
 
 ### Negative / trade-offs
 
-- Every client or tool must implement an appropriate supported sign-in or key
-  flow and handle credential expiry or revocation.
+- Each current client or tool implements an appropriate supported sign-in or key
+  flow and handles credential expiry or revocation.
 - Authentication availability depends on the configured instance capabilities,
   such as mail delivery or an optional identity provider.
 
