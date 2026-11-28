@@ -30,10 +30,12 @@ component establishes its own ADR collection.
    options are still open. When there is a concrete direction, add a short ADR
    with status `proposed`. Link relevant discussion, issues or evidence when
    they exist.
-3. **Accept, then implement.** Maintainers change an ADR to `accepted` after
-   review. Cross-cutting implementation PRs link the accepted ADR.
+3. **Establish or accept deliberately.** Use `established` only to record
+   behavior demonstrably implemented and documented already. Maintainers change
+   a newly agreed direction to `accepted` after review; cross-cutting
+   implementation PRs link the accepted ADR.
 4. **Replace rather than rewrite.** When a later decision changes an accepted
-   ADR, create a new ADR and mark the old one `superseded`.
+   or established ADR, create a new ADR and mark the old one `superseded`.
 
 ## Current component decision registers
 

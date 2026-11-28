@@ -1,6 +1,6 @@
 # Preserve portability and independent instances as product goals
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** product + API + clients
 

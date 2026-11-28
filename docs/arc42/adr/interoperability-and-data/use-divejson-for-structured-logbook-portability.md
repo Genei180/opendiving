@@ -1,6 +1,6 @@
 # Use DiveJSON for structured logbook portability
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** product + API + clients and tools
 

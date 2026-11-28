@@ -1,6 +1,6 @@
 # Short decision title
 
-- **Status:** proposed | accepted | superseded
+- **Status:** proposed | established | accepted | superseded
 - **Date:** YYYY-MM-DD
 - **Deciders:** maintainers and contributors involved in the decision
 - **Scope:** product | API + web | API + iOS | all clients | deployment

@@ -1,6 +1,6 @@
 # Keep direct device integration client-specific
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** product + clients
 

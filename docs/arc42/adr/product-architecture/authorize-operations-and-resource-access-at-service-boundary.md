@@ -1,6 +1,6 @@
 # Authorize operations and resource access at the service boundary
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** API + clients and tools
 

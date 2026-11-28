@@ -23,12 +23,12 @@ Next.js, or FastAPI implementations.
 | Client implementers | A stable, documented server contract and reusable domain/synchronisation concepts where appropriate. |
 | Instance operators | Control over their instance, its users, data, configuration and backups. |
 
-## Quality goals
+## Proposed quality goals
 
-These are the product qualities OpenDiving should optimize for. They are
-targets for future decisions, not a claim that every current client or feature
-already fulfils them. Their ordering is a starting point for discussion, not a
-claim that trade-offs never occur.
+These are proposed product qualities for collaborative discussion and
+prioritization. They are targets for future decisions, not a claim that every
+current client or feature already fulfils them. Their ordering is a starting
+point for discussion, not a claim that trade-offs never occur.
 
 1. **Usability** — everyday diving workflows are understandable, accessible
    and efficient on the device a person chooses to use.

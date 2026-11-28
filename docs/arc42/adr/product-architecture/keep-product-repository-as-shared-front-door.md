@@ -1,6 +1,6 @@
 # Keep the product repository as the shared front door
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** product
 

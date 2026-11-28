@@ -1,6 +1,6 @@
 # Coordinate contract changes and product releases across components
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** product + API + clients
 

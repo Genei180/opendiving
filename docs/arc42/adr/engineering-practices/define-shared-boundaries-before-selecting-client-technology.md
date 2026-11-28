@@ -1,6 +1,6 @@
 # Define shared boundaries before selecting client technology
 
-- **Status:** accepted
+- **Status:** proposed
 - **Date:** 2026-11-21
 - **Scope:** product + all clients
 
@@ -32,7 +32,7 @@ or sharing code for a problem that does not need a common solution.
    migration paths against those boundaries.
 3. Continue client-specific evolution without identifying common boundaries.
 
-## Decision outcome
+## Proposed direction
 
 Keep the established boundaries below and do not select a common client
 technology, shared runtime or migration direction until it solves a named

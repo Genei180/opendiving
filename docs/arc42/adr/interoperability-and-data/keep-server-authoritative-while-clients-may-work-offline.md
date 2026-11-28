@@ -1,6 +1,6 @@
 # Keep the server authoritative while clients may work offline
 
-- **Status:** accepted
+- **Status:** established
 - **Date:** 2026-11-21
 - **Scope:** API + all clients
 
